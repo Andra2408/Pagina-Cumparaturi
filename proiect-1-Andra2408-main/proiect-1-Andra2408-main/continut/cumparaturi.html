@@ -1,0 +1,32 @@
+<h2>Cumpărături</h2>
+
+<label for="modStocare">Alege metoda de stocare:</label>
+<select id="modStocare">
+    <option value="localStorage">localStorage</option>
+    <option value="indexedDB">IndexedDB</option>
+</select>
+
+<form id="form-cumparaturi">
+    <label for="nume">Nume produs:</label>
+    <input type="text" id="nume" required>
+
+    <label for="cantitate">Cantitate:</label>
+    <input type="text" id="cantitate" required>
+
+    <button type="submit">Adaugă</button>
+</form>
+
+<hr>
+
+<table>
+    <thead>
+        <tr>
+            <th>Nr.</th>
+            <th>Nume Produs</th>
+            <th>Cantitate</th>
+        </tr>
+    </thead>
+    <tbody id="tabel-cumparaturi"></tbody>
+</table>
+
+<script src="js/cumparaturi.js"></script>

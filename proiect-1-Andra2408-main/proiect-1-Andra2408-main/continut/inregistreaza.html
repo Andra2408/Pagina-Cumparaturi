@@ -1,0 +1,87 @@
+
+    <header class="header-container">
+        <img src="img/people-logo.jpg" alt="Înregistrează-te" class="logo">
+        <h1 class="titlu">Înregistrează-te</h1>
+    </header>
+    <script src="script.js"></script>
+   
+    
+
+    <form id="form-inregistrare">
+        <fieldset>
+            <legend class="subtitlu">Informații generale</legend>
+            
+            <label for="nume">Nume utilizator:</label>
+            <input type="text" id="username" name="nume" required>
+            <br><br>
+
+            <label for="parola">Parola:</label>
+            <input type="password" id="password" name="parola" required>
+            <br><br>
+
+            <label for="name">Nume:</label>
+            <input type="text" id="nume" name="name" >
+            <br><br>
+
+            <label for="prenume">Prenume:</label>
+            <input type="text" id="prenume" name="prenume">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <br><br>
+
+            <label for="telefon">Telefon:</label>
+            <input type="tel" id="telefon" name="telefon">
+            <br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend class="subtitlu">Informații personale</legend>
+
+            <label for="sex">Sex:</label>
+            <select id="sex" name="sex">
+                <option value="masculin">Masculin</option>
+                <option value="feminin">Feminin</option>
+            </select>
+            <br><br>
+
+            <label for="mancare">Mâncarea preferată:</label>
+            <input list="mancare-list" id="mancare" name="mancare">
+            <datalist id="mancare-list">
+                <option value="Pizza">
+                <option value="Paste">
+                <option value="Sushi">
+                <option value="Salată">
+                <option value="Fructe de mare">
+            </datalist>
+            <br><br>
+
+            <label for="culoare">Culoarea preferată:</label>
+            <input type="color" id="culoare" name="culoare">
+            <br><br>
+
+            <label for="nastere">Data nașterii:</label>
+            <input type="date" id="nastere" name="nastere">
+            <br><br>
+
+            <label for="ora">Ora nașterii:</label>
+            <input type="time" id="ora" name="ora">
+            <br><br>
+
+            <label for="varsta">Vârsta:</label>
+            <input type="range" id="varsta" name="varsta" min="0" max="100">
+            <br><br>
+
+            <label for="website">Adresa paginii personale:</label>
+            <input type="text" id="pagina_personala" name="pagina_personala">
+            <br><br>
+
+            <label for="descriere">Descriere:</label>
+            <textarea id="descriere" name="descriere" rows="4" cols="40"></textarea>
+            <br><br>
+
+        </fieldset>
+
+        <button type="submit">Înregistrează</button>
+    </form>

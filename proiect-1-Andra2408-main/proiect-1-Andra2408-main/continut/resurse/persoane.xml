@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<persoane xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="persoane.xsd">
+    <persoana id="1">
+        <nume>Popescu</nume>
+        <prenume>Ion</prenume>
+        <varsta>23</varsta>
+        <adresa>
+            <strada>Principala</strada>
+            <numarul>21</numarul>
+            <localitate>Iasi</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+        <telefon>0754765765</telefon>
+        <email>ion.popescu@gmail.com</email>
+        <educatie>
+            <institutie>Universitatea Tehnica "Gheorghe Asachi"</institutie>
+            <domeniu>CTI</domeniu>
+            <an_absolvire>2024</an_absolvire>
+        </educatie>
+        <experienta>
+            <loc_de_munca>Software Developer</loc_de_munca>
+            <ani_experienta>3</ani_experienta>
+        </experienta>
+    </persoana>
+    <persoana id="2">
+        <nume>Eva</nume>
+        <prenume>Maria</prenume>
+        <varsta>26</varsta>
+        <adresa>
+            <strada>Victoriei</strada>
+            <numarul>47</numarul>
+            <localitate>Bucuresti</localitate>
+            <judet>Bucuresti</judet>
+            <tara>Romania</tara>
+        </adresa>
+        <telefon>0743265487</telefon>
+        <email>eva.maria@gmail.com</email>
+        <educatie>
+            <institutie>Universitatea Tehnica "Gheorghe Asachi"</institutie>
+            <domeniu>IS</domeniu>
+            <an_absolvire>2020</an_absolvire>
+        </educatie>
+        <experienta>
+            <loc_de_munca>Project Manager</loc_de_munca>
+            <ani_experienta>5</ani_experienta>
+        </experienta>
+    </persoana>
+</persoane>

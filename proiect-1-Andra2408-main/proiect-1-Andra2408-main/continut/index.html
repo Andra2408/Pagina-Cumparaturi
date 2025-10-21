@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ro">
+    <head>
+    <title>Acasă</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <script src="js/script.js"></script>
+
+
+    <script>
+    function schimbaContinut(resursa, jsFisier, jsFunctie) {
+        console.log(`Se încearcă încărcarea ${resursa}.html`);
+        
+        fetch(`continut/${resursa}.html`)
+            .then(response => {
+                if (!response.ok) throw new Error(`Nu s-a găsit fișierul: ${resursa}.html!`);
+                return response.text();
+            })
+            .then(data => {
+                console.log("Fișier HTML încărcat cu succes");
+                document.getElementById("continut").innerHTML = data;
+                
+                if (jsFisier) {
+                    console.log(`Încărcăm fișierul JS: ${jsFisier}`);
+                    
+                    var elementScript = document.createElement('script');
+                    elementScript.onload = function () {
+                        console.log("Fișierul JS a fost încărcat");
+                        
+                        if (jsFunctie) {
+                            console.log(`Apelăm funcția: ${jsFunctie}`);
+                            if (typeof window[jsFunctie] === "function") {
+                                window[jsFunctie]();  
+                            } else {
+                                console.error(`Funcția ${jsFunctie} nu există!`);
+                            }
+                        }
+                    };
+                    elementScript.onerror = function () {
+                        console.error("Eroare la încărcarea fișierului JS!");
+                    };
+                    elementScript.src = jsFisier;
+                    document.head.appendChild(elementScript);
+                } else if (jsFunctie) {
+                    if (typeof window[jsFunctie] === "function") {
+                        window[jsFunctie]();  
+                    } else {
+                        console.error(`Funcția ${jsFunctie} nu există!`);
+                    }
+                }
+            })
+            .catch(error => console.error("Eroare la încărcare:", error));
+    }
+
+    window.onload = function() {
+        schimbaContinut('acasa');
+    };
+    </script>
+    </head>
+    <body>
+      
+        
+      
+        <nav>
+        
+        <a onclick="schimbaContinut('acasa')">Acasă</a>
+        <a onclick="schimbaContinut('inregistreaza','js/script.js','initInregistrare')">Înregistrează-te</a>
+        <a onclick="schimbaContinut('despre')">Despre</a>
+        <a onclick="schimbaContinut('video')">Video</a>
+        <a onclick="schimbaContinut('desen')">Desen</a>
+        <a onclick="schimbaContinut('invat', 'js/script.js', 'initInvat')">Învăț</a>
+        <a onclick="schimbaContinut('persoane', 'js/persoane.js', 'incarcaPersoane')">Persoane</a>
+        <a onclick="schimbaContinut('verifica', 'js/script.js', 'initVerificare')">Verificare</a>
+        <a onclick="schimbaContinut('cumparaturi', 'js/cumparaturi.js')">Cumpărături</a>
+
+
+    </nav>
+    <main id="continut">
+            
+    </main>
+    </body>
+</html>

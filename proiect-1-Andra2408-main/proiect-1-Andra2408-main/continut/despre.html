@@ -1,0 +1,75 @@
+
+    <header>
+        <img src="img/bibliotecaa.jpg" alt="Carti online" width="1500" height="200">
+        <h1>Cărți online</h1>
+        <p>Un cititor trăieşte o <i>mie de vieţi</i>. Cel care nu citeşte niciodată <i> trăieşte una singură</i>.</p>
+
+        <p>Un exemplu de site unde puteți accesa cărți online
+            <a href="https://cartigratis.com/"> cartigratis.com.</a>
+        </p>
+        <p>Cărți populare și îndrăgite de cititori:</p>
+        <table >
+            <tr>
+                <th>Titlu</th>
+                <th>Autor</th>
+                <th>Gen</th>
+            </tr>
+            <tr>
+                <td>Înainte să te cunosc</td>
+                <td>Jojo Moyes</td>
+                <td>Literarură contemporană</td>
+            </tr>
+            <tr>
+                <td>Secretele succesului</td>
+                <td>Dale Carnegie</td>
+                <td>Psihologie</td>
+            </tr>
+            <tr>
+                <td>O minciună perfectă</td>
+                <td>Peter Swanson</td>
+                <td> Detective</td>
+            </tr>
+            <tr>
+                <td>Harry Potter și Piatra Filozofală</td>
+                <td>J.K. Rowling</td>
+                <td>Literatură universală</td>
+            </tr>
+        </table>
+
+    </header>
+    <h2>Lasă o recenzie despre o carte</h2>
+    <form id="form-recenzie" >
+        <label for="utilizator">Nume:</label>
+        <input type="text" id="utilizator"  required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="titlu">Titlul Cărții:</label>
+        <input type="text" id="titlu" name="titlu" required>
+        <br><br>
+
+        <label for="recenzie">Recenzia Cărții:</label>
+        <textarea id="recenzie" name="recenzie" rows="5" cols="40" required></textarea>
+        <br><br>
+
+        <input type="checkbox" id="acord" name="acord" required>
+        <label for="acord">Sunt de acord cu furnizarea datelor personale.</label>
+        <br><br>
+
+        <button type="submit">Trimite Recenzia</button>
+    </form>
+    <p id="feedback">   </p>
+    <h2>Tipuri de liste utilizate în biblioteci online</h2>
+    <ol>
+        <li> - Literatură motivațională</li>
+        <li>- Top 100</li>
+        <li> - Literatură universală</li>
+        <li> - Literatură contemporană</li>
+        <li> - Detective</li>
+        <li> - Comunicare</li>
+    </ol>
+    
+    <h2>Acces rapid la cărți online</h2>
+    <iframe src="https://cartigratis.com/" width="600" height="400" title="Cărți online"></iframe>

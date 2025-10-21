@@ -1,0 +1,162 @@
+body{
+    background: linear-gradient(to bottom, bisque, bisque);
+    color:coral;
+    padding: 0px;
+    margin: 0;
+    
+}
+h1 {
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease-in-out;
+}
+button {
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+}
+.container {
+    width: 80%;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+  
+  
+}
+nav {
+    background: burlywood;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    margin: 0 10px;
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+h2::before {
+    content: "📖 ";
+    
+    
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td ,tr{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+
+}
+form {
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    background: linear-gradient(to right, #f8f9fa, #b7c5d2);
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+button {
+    background-color: #ceb24e;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: #f6b635;
+}
+legend {
+    font-weight: bold;
+    color: chocolate;
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+legend:hover {
+    color: darkred;
+    transform: scale(1.1);
+}
+.video-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+.video-container iframe{
+    flex: 1 1 400px;
+    max-width: 600px;
+    height: 315px;
+}
+.animate-title:hover{
+    transform: scale(1.1);
+    color: coral;
+}
+@media screen and (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .video-container iframe {
+        width: 100%;
+        height: auto;
+    }
+}
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+    padding: 20px;
+}
+section {
+    background:antiquewhite ;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+aside ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+aside ul li a:hover {
+    color: red;
+}
+#carte {
+    animation: animatieCarte 2s ease-in-out forwards;
+}
+
+
+@keyframes animatieCarte {
+    0% {
+        transform: translate(0, 0px);
+    }
+    50% {
+        transform: translate(230px, 270px); 
+    }
+    100% {
+        transform: translate(0, 0px); 
+    }
+}
